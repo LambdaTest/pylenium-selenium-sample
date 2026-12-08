@@ -1,4 +1,4 @@
-selenium==4.38.0
+selenium==4.54.0
 blinker==1.9.0
 pytest==8.4.2
 pyleniumio==1.21.0
